@@ -32,9 +32,9 @@
 
 ### Presentation
 
-- [예선 최종 발표 자료 (PDF)]
+- [[예선 최종 발표 자료 (PDF)]](https://github.com/yeanha/DCC2025/blob/be996a5438ca46467030e228cda2a8ae68901e63/PPT/%EA%B0%99%EC%9D%B4DATA_%EC%98%88%EC%84%A0PPT.pdf)
   
-- [본선 최종 발표 자료 (PDF)]
+- [[본선 최종 발표 자료 (PDF)]](https://github.com/yeanha/DCC2025/blob/be996a5438ca46467030e228cda2a8ae68901e63/PPT/%EA%B0%99%EC%9D%B4DATA_%EB%B3%B8%EC%84%A0PPT.pdf)
 
 
 ---
